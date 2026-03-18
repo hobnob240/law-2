@@ -1,0 +1,1 @@
+const b=document.getElementById('menuToggle');const p=document.getElementById('mobilePanel');if(b&&p){b.addEventListener('click',()=>p.classList.toggle('open'));}
